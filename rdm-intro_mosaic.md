@@ -670,23 +670,36 @@ Wilkinson, M. D. et al. (2016). The FAIR Guiding Principles for scientific data 
 
 ## CARE Principles
 
-Archaeological research may involve data relating to Indigenous peoples,
-their ancestors, cultural heritage, lands, traditions and knowledge.
+{{0-1}}
+************
+>Archaeological research may involve data relating to Indigenous peoples, their ancestors, cultural heritage, traditions or knowledge.
+>
+>- CARE focusses people and purpose
+>- FAIR focusses mainly data reuse
 
-- CARE focusses about people and purpose
-- FAIR focusses mainly data reuse
+---
 
-The CARE principles encourage us to consider:
+************
 
-- **Collective Benefit:** Who benefits from the collection, analysis and publication of archaeological data?
-- **Authority to Control:** Who should have a say in how data relating to Indigenous communities, ancestral remains or cultural heritage are accessed and used?
-- **Responsibility:** How can researchers and institutions involve relevant communities and respect their interests?
-- **Ethics:** Are there cultural, spiritual, legal or ethical reasons to restrict access or reuse?
+{{1}}
+************
+>The **CARE** principles encourage us to consider:
+>
+>- **C**ollective Benefit: Who benefits from the collection, analysis and publication of archaeological data?
+>- **A**uthority to Control: Who should have a say in how data relating to Indigenous communities, ancestral remains or cultural heritage are accessed and used?
+>- **R**esponsibility: How can researchers and institutions involve relevant communities and respect their interests?
+>- **E**thics: Are there cultural, spiritual, legal or ethical reasons to restrict access or reuse?
+>
+>Community involvement is project-specific and should occur before publication, ideally during planning.
 
-Community involvement is project-specific and should occur before publication, ideally during planning.
+---
+************
 
+{{3}}
+************
 > **Discussion**
 >
+> - How do you manage community involvement?
 > - Should all archaeological research data be openly accessible?
 > - Who should be involved in deciding which data can be shared and under what conditions?
 
@@ -698,6 +711,8 @@ Global Indigenous Data Alliance (GIDA): CARE Principles for Indigenous Data Gove
 Carroll, S. R. et al. (2020): The CARE Principles for Indigenous Data Governance. Data Science Journal, 19(1). https://doi.org/10.5334/dsj-2020-043
 
 </small>
+
+************
 
 ## Little Data Experiment
 
