@@ -412,7 +412,7 @@ Key features include, among other things:
 
 ************
 
-{{1}}
+{{1-2}}
 *************
 5-Star Open Data 
 ---
@@ -444,11 +444,11 @@ Key features include, among other things:
 > An important goal in research data management is to keep data reusable in the ~~long term~~ and ~~independent of individuals~~.
 >
 >Guiding principles are the
->🔍 **F**
->🔐 **A**
->🔗 **I**
->♻️ **R**
->principles
+>**F**
+>**A**
+>**I**
+>**R**
+>principles.
 
 <div style="page-break-after: always;"></div>
 
